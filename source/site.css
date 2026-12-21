@@ -239,6 +239,7 @@ h3 {
 
 h3 a:hover { text-decoration: underline 1px; text-underline-offset: .18em; }
 .authors { font-size: clamp(12px, 1.32cqw, 14px); color: var(--muted); line-height: 1.35; }
+.authors strong { font-weight: 600; }
 
 .pager {
   margin-top: auto;
