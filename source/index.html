@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Juho Kim · Carnegie Mellon University</title>
+  <meta name="description" content="Juho Kim is a PhD student in computer science at Carnegie Mellon University studying computational game theory with Tuomas Sandholm.">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+  <script defer src="bonsai.js"></script>
+</head>
+<body>
+  <svg class="symbols" width="0" height="0" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 16 16">
+      <path d="M2.5 13.5L13 3M3.25 3H13V12.75"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 22 14">
+      <path d="M1 7H20M14 1L20 7 14 13"/>
+    </symbol>
+  </svg>
+
+  <aside aria-label="Researcher profile">
+    <header>
+      <h1>Juho Kim</h1>
+      <p class="affiliation">PhD student, Computer Science<br>Carnegie Mellon University</p>
+    </header>
+    <p class="bio">I study computational game theory with <a href="https://www.cs.cmu.edu/~sandholm/" target="_blank" rel="noopener noreferrer">Tuomas Sandholm</a>.</p>
+    <div class="links">
+      <button type="button" data-email aria-expanded="false" aria-controls="email" hidden>
+        Email
+        <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 6L8 11 13 6"/></svg>
+      </button>
+      <div id="email">juhok [at] cs [dot] cmu [dot] edu</div>
+      <a href="https://github.com/AussieSeaweed/personal-cv/releases/latest/download/main.pdf" target="_blank" rel="noopener noreferrer">
+        CV <svg aria-hidden="true"><use href="#external"/></svg>
+      </a>
+      <a href="https://scholar.google.com/citations?user=iHbLHD0AAAAJ" target="_blank" rel="noopener noreferrer">
+        Google Scholar <svg aria-hidden="true"><use href="#external"/></svg>
+      </a>
+      <a href="https://github.com/AussieSeaweed" target="_blank" rel="noopener noreferrer">
+        GitHub <svg aria-hidden="true"><use href="#external"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/aussieseaweed/" target="_blank" rel="noopener noreferrer">
+        LinkedIn <svg aria-hidden="true"><use href="#external"/></svg>
+      </a>
+    </div>
+
+    <figure class="bonsai" aria-label="Bonsai diagram">
+      <button class="toggle-tree" disabled type="button" aria-label="Refine. Fold the two matching branches together" data-stage="Refine" aria-describedby="bonsai-stages">
+        <svg viewBox="-69 -4.3 138 108" width="100%" aria-hidden="true" stroke="currentColor" stroke-width=".92" fill="none">
+          <defs>
+            <g id="jk-bonsai-branch">
+              <path d="M0 23.8V35.7 M-18 47.6L0 35.7 18 47.6 M-18 75.6L0 87.5 18 75.6
+                M-18 47.6L-27 61.6 -18 75.6 M-18 47.6L-9 61.6 18 75.6
+                M18 47.6L9 61.6 -18 75.6 M18 47.6L27 61.6 18 75.6"/>
+              <circle class="sequence" cx="0" cy="23.8" r="2.95" fill="#8cdaf8"/>
+              <rect x="-4" y="31.7" width="8" height="8" fill="#bfbfff"/>
+              <circle cx="-18" cy="47.6" r="2.95" fill="#80bfbf"/>
+              <circle cx="18" cy="47.6" r="2.95" fill="#cc99cc"/>
+              <g transform="translate(0 61.6)">
+                <path d="M-27 -4.5l4.5 4.5 -4.5 4.5 -4.5 -4.5Z" fill="#fff759"/>
+                <path d="M-9 -4.5l4.5 4.5 -4.5 4.5 -4.5 -4.5Z" fill="#ffb973"/>
+                <path d="M9 -4.5l4.5 4.5 -4.5 4.5 -4.5 -4.5Z" fill="#e2c6a9"/>
+                <path d="M27 -4.5l4.5 4.5 -4.5 4.5 -4.5 -4.5Z" fill="#d9ff66"/>
+              </g>
+              <circle cx="-18" cy="75.6" r="2.95" fill="#ffc7c7"/>
+              <circle cx="18" cy="75.6" r="2.95" fill="#f68ccb"/>
+              <path d="M0 80.833L5.774 90.833H-5.774Z" fill="#ff6666"/>
+            </g>
+          </defs>
+          <path class="stem" d="M0 0V11.9"/>
+          <path class="joins-left" d="M0 11.9L-36 23.8M-36 87.5L0 99.4"/>
+          <path class="joins-right" d="M0 11.9L36 23.8M36 87.5L0 99.4"/>
+          <use class="west" href="#jk-bonsai-branch" transform="translate(-36 0)"/>
+          <use class="east" href="#jk-bonsai-branch" transform="translate(36 0) scale(-1 1)"/>
+          <rect class="opening" x="-4" y="-4" width="8" height="8" fill="#5959ff" transform="translate(0 11.9)"/>
+          <circle class="origin" cy="0" r="2.95" fill="var(--empty)"/>
+          <circle cy="99.4" r="2.95" fill="var(--empty)"/>
+        </svg>
+      </button>
+      <span id="bonsai-stages" role="tooltip" hidden><span class="current">Refine</span>, <span>Fold</span>, <span>Trim</span></span>
+    </figure>
+  </aside>
+
+  <main id="publications">
+    <h2>Publications<sup></sup></h2>
+    <nav class="filters" aria-label="Publication type" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="conference" aria-pressed="false">
+        <svg class="key" aria-hidden="true" viewBox="0 0 16 16"><rect x="2" y="2" width="12" height="12" fill="#9999ff"/></svg>
+        Conferences
+      </button>
+      <button type="button" data-filter="journal" aria-pressed="false">
+        <svg class="key" aria-hidden="true" viewBox="0 0 16 16"><path d="M8 1.2L15 14H1Z" fill="#ff9999"/></svg>
+        Journals
+      </button>
+      <button type="button" data-filter="working" aria-pressed="false">
+        <svg class="key" aria-hidden="true" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.3" fill="#8dccca"/></svg>
+        Working papers
+      </button>
+      <button type="button" data-filter="workshop" aria-pressed="false">
+        <svg class="key" aria-hidden="true" viewBox="0 0 16 16"><path d="M8 .5L15.5 8 8 15.5 .5 8Z" fill="#ffe881"/></svg>
+        Workshops
+      </button>
+    </nav>
+
+    <div class="items">
+      <article class="item" data-type="conference">
+        <div class="imprint">AAMAS 2027</div>
+        <h3>Parallelizing Counterfactual Regret Minimization</h3>
+        <p class="authors">J. Kim and T. Sandholm</p>
+      </article>
+
+      <article class="item" data-type="conference">
+        <div class="imprint">NeurIPS 2026</div>
+        <h3><a href="https://openreview.net/forum?id=AM8CDDd3XE" target="_blank" rel="noopener noreferrer">Watermarking Game-Playing Agents in Perfect-Information Extensive-Form Games</a></h3>
+        <p class="authors">J. Kim, F. Fang, and T. Sandholm</p>
+      </article>
+
+      <article class="item" data-type="journal">
+        <div class="imprint">Political Science Research and Methods 2026</div>
+        <h3><a href="https://doi.org/10.1017/psrm.2026.10121" target="_blank" rel="noopener noreferrer">Racialization of the Democratic Peace in Foundational Embedding Models</a></h3>
+        <p class="authors">J. Kim</p>
+      </article>
+
+      <article class="item" data-type="working">
+        <div class="imprint">arXiv 2026</div>
+        <h3><a href="https://doi.org/10.48550/arXiv.2608.14977" target="_blank" rel="noopener noreferrer">Watermarked Game Solving via Perturbed Regret Minimization</a></h3>
+        <p class="authors">J. Kim and T. Sandholm</p>
+      </article>
+
+      <article class="item" data-type="working">
+        <div class="imprint">arXiv 2026</div>
+        <h3><a href="https://doi.org/10.48550/arXiv.2605.15543" target="_blank" rel="noopener noreferrer">Domain-Independent Game Abstraction using Word Embedding Techniques</a></h3>
+        <p class="authors">J. Kim and T. Sandholm</p>
+      </article>
+
+      <article class="item" data-type="working">
+        <div class="imprint">arXiv 2026</div>
+        <h3><a href="https://doi.org/10.48550/arXiv.2605.14261" target="_blank" rel="noopener noreferrer">Heuristic Pathologies and Further Variance Reduction via Uncertainty Propagation in the AIVAT Family of Techniques</a></h3>
+        <p class="authors">J. Kim and T. Sandholm</p>
+      </article>
+
+      <article class="item" data-type="journal">
+        <div class="imprint">IEEE Transactions on Games 2025</div>
+        <h3><a href="https://doi.org/10.1109/TG.2023.3325637" target="_blank" rel="noopener noreferrer">PokerKit: A Comprehensive Python Library for Fine-Grained Multi-Variant Poker Game Simulations</a></h3>
+        <p class="authors">J. Kim</p>
+      </article>
+
+      <article class="item" data-type="conference">
+        <div class="imprint">CoG 2025</div>
+        <h3><a href="https://doi.org/10.1109/CoG64752.2025.11114139" target="_blank" rel="noopener noreferrer">Empirical Validation of the Independent Chip Model</a></h3>
+        <p class="authors">J. Kim</p>
+      </article>
+
+      <article class="item" data-type="conference">
+        <div class="imprint">CoG 2024</div>
+        <h3><a href="https://doi.org/10.1109/CoG60054.2024.10645611" target="_blank" rel="noopener noreferrer">Recording and Describing Poker Games</a></h3>
+        <p class="authors">J. Kim</p>
+      </article>
+
+      <article class="item" data-type="workshop">
+        <div class="imprint">SICon 2024</div>
+        <h3><a href="https://doi.org/10.18653/v1/2024.sicon-1.1" target="_blank" rel="noopener noreferrer">Observing the Southern US Culture of Honor Using Large-Scale Social Media Analysis</a></h3>
+        <p class="authors">J. Kim and M. Guerzhoy</p>
+      </article>
+    </div>
+
+    <nav class="pager" aria-label="Publication pages" hidden>
+      <span class="range" role="status"></span>
+      <button type="button" data-step="-1" aria-label="Previous papers">
+        <svg aria-hidden="true"><use href="#arrow"/></svg>
+      </button>
+      <button type="button" data-step="1" aria-label="Next papers">
+        <svg aria-hidden="true"><use href="#arrow"/></svg>
+      </button>
+    </nav>
+  </main>
+</body>
+</html>
