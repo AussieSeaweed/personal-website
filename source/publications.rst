@@ -11,7 +11,9 @@ Journals
 Conferences
 -----------
 
-3. **J. Kim**, `F. Fang <https://feifang.info/>`_, and `T. Sandholm <https://www.cs.cmu.edu/~sandholm/>`_ (2026). Watermarking Game-Playing Agents in Perfect-Information Extensive-Form Games. In: Proceedings of the Annual Conference on Neural Information Processing Systems (NeurIPS). (Acceptance rate: 25.7%)
+4. **J. Kim** and `T. Sandholm <https://www.cs.cmu.edu/~sandholm/>`_ (2026). Parallelizing Counterfactual Regret Minimization. In: Proceedings of the International Conference on Autonomous Agents and Multiagent Systems (AAMAS). (Acceptance rate: 15.5%)
+
+3. **J. Kim**, `F. Fang <https://feifang.info/>`_, and `T. Sandholm <https://www.cs.cmu.edu/~sandholm/>`_ (2026). Watermarking Game-Playing Agents in Perfect-Information Extensive-Form Games. In: `Proceedings of the Annual Conference on Neural Information Processing Systems (NeurIPS) <https://openreview.net/forum?id=AM8CDDd3XE>`_. (Acceptance rate: 25.7%)
 
 2. **J. Kim** (2025). `Empirical Validation of the Independent Chip Model <https://doi.org/10.1109/CoG64752.2025.11114139>`_. In: Proceedings of the IEEE Conference on Games (CoG). (Short paper, acceptance rate: 42%)
 
@@ -25,10 +27,8 @@ Workshops
 Working papers
 --------------
 
-4. **J. Kim** and `T. Sandholm <https://www.cs.cmu.edu/~sandholm/>`_ (2026). `Watermarked Game Solving via Perturbed Regret Minimization <https://doi.org/10.48550/arXiv.2608.14977>`_.
+3. **J. Kim** and `T. Sandholm <https://www.cs.cmu.edu/~sandholm/>`_ (2026). `Watermarked Game Solving via Perturbed Regret Minimization <https://doi.org/10.48550/arXiv.2608.14977>`_.
 
-3. **J. Kim** and `T. Sandholm <https://www.cs.cmu.edu/~sandholm/>`_ (2026). `Domain-Independent Game Abstraction using Word Embedding Techniques <https://doi.org/10.48550/arXiv.2605.15543>`_.
-
-2. **J. Kim** and `T. Sandholm <https://www.cs.cmu.edu/~sandholm/>`_ (2026). `Parallelizing Counterfactual Regret Minimization <https://doi.org/10.48550/arXiv.2605.14277>`_.
+2. **J. Kim** and `T. Sandholm <https://www.cs.cmu.edu/~sandholm/>`_ (2026). `Domain-Independent Game Abstraction using Word Embedding Techniques <https://doi.org/10.48550/arXiv.2605.15543>`_.
 
 1. **J. Kim** and `T. Sandholm <https://www.cs.cmu.edu/~sandholm/>`_ (2026). `Heuristic Pathologies and Further Variance Reduction via Uncertainty Propagation in the AIVAT Family of Techniques <https://doi.org/10.48550/arXiv.2605.14261>`_.
