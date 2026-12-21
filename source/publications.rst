@@ -11,7 +11,7 @@ Journals
 Conferences
 -----------
 
-4. **J. Kim** and `T. Sandholm <https://www.cs.cmu.edu/~sandholm/>`_ (2026). Parallelizing Counterfactual Regret Minimization. In: Proceedings of the International Conference on Autonomous Agents and Multiagent Systems (AAMAS). (Acceptance rate: 15.5%)
+4. **J. Kim** and `T. Sandholm <https://www.cs.cmu.edu/~sandholm/>`_ (2027). Parallelizing Counterfactual Regret Minimization. In: Proceedings of the International Conference on Autonomous Agents and Multiagent Systems (AAMAS). (Acceptance rate: 15.5%)
 
 3. **J. Kim**, `F. Fang <https://feifang.info/>`_, and `T. Sandholm <https://www.cs.cmu.edu/~sandholm/>`_ (2026). Watermarking Game-Playing Agents in Perfect-Information Extensive-Form Games. In: `Proceedings of the Annual Conference on Neural Information Processing Systems (NeurIPS) <https://openreview.net/forum?id=AM8CDDd3XE>`_. (Acceptance rate: 25.7%)
 
