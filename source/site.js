@@ -11,8 +11,7 @@
   // All papers and links are in the HTML, including when scripting is disabled.
   const filters = document.querySelector(".filters");
   const buttons = [...filters.querySelectorAll("[data-filter]")];
-  const list = document.querySelector(".items");
-  const papers = [...list.querySelectorAll("article")];
+  const papers = [...document.querySelectorAll(".items article")];
   const count = document.querySelector("h2 sup");
   const pager = document.querySelector(".pager");
   const range = pager.querySelector(".range");
@@ -35,7 +34,6 @@
     for (const paper of papers) paper.hidden = !visible.includes(paper);
 
     count.textContent = matches.length;
-    list.classList.toggle("full", visible.length === size);
     previous.disabled = page === 0;
     next.disabled = start + size >= matches.length;
     pager.hidden = matches.length <= size;
